@@ -6,4 +6,3 @@
   - Web検索しても情報が見つからない。
 - Battery management IC: UN8HX
   - Li-Ion Battery Charger with Thermal Regulation
-  - 
