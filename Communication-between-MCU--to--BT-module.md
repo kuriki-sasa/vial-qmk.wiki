@@ -35,6 +35,7 @@ TPS40が搭載しているBTモジュールがサポートしている拡張コ�
 | AT+LEDPAGE?      | -                     | MCU    | ??? |
 | +LEDPAGE:        | ???                   | Module | ??? |
 | AT+CONN=         | BTスロット番号(1-3)      | MCU    | 選択中の接続先と接続する。応答はOK。                                     |
+| AT+DISCONN       | -                     | MCU    | 接続中の機器と切断する。応答はOK。                                       |
 
 
 
