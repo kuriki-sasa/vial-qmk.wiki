@@ -30,11 +30,11 @@ TPS40が搭載しているBTモジュールがサポートしている拡張コ�
 | AT+KEYBOARD=     | BTスロット番号(1-3)      | MCU    | 接続先を選択する。接続はしない？ 応答はOK。                               |
 | AT+KEYBOARD?     | -                     | MCU    | 接続先を問い合わせる。応答は接続先通知の後にOK。                            |
 | +KEYBOARD:       | BTスロット番号(1-3)      | Module | 接続先を通知する。                                                   |
-| AT+DISCOVER=     | BTスロット番号(1-3)      | MCU    | ペアリング開始を要求する。応答はOK。                                     |
+| AT+DISCOVER=     | 2固定???               | MCU    | ペアリング開始を要求する。応答はOK。                                     |
 | +EVENT:          | イベントID              | Module | イベント通知。応答はなし。IDについては別項でまとめる。                       |
 | AT+LEDPAGE?      | -                     | MCU    | ??? |
 | +LEDPAGE:        | ???                   | Module | ??? |
-| AT+CONN=         | BTスロット番号(1-3)      | MCU    | 選択中の接続先と接続する。応答はOK。                                     |
+| AT+CONN=         | 3固定???               | MCU    | 選択中の接続先と接続する。応答はOK。                                     |
 | AT+DISCONN       | -                     | MCU    | 接続中の機器と切断する。応答はOK。                                       |
 
 
